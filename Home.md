@@ -1,0 +1,1 @@
+Visit the official Pandora FMS wiki at: [wiki.pandorafms.com](http://wiki.pandorafms.com/index.php?title=Main_Page)
